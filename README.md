@@ -1,7 +1,7 @@
-# Car Rental Application
+# Car Rental Application 
 
 A full-stack car rental platform built using a modular microservices architecture that separates authentication, car management, booking, and payment responsibilities.
-
+ 
 ---
 
 ## 📌 Project Overview
